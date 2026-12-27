@@ -2,7 +2,7 @@
 
 https://unggix.github.io/conference-info/ 의 소스입니다. `main` 브랜치 루트가 GitHub Pages로 배포됩니다.
 
-- `index.html`: 페이지. 색과 글꼴은 홈페이지(`unggix.github.io`)를 따릅니다.
+- `index.html`: 페이지. 구성은 [AI Conference Deadlines](https://aideadlin.es/)를 참고했습니다.
 - `conferences.json`: 학회 데이터. 일정은 이 파일만 고치면 됩니다.
 - `scripts/check_cfps.py`: 매월 1일 공식 링크 접속을 점검해 Issue를 만듭니다. 날짜는 바꾸지 않습니다.
 
