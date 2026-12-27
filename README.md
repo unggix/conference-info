@@ -1,14 +1,15 @@
-# Conference Info (14 conferences)
+# Conference Info
 
-GitHub Pages 정적 웹사이트 + 매월 1일 오전 9시(KST) 공식 CFP 링크 점검.
+https://unggix.github.io/conference-info/ 의 소스입니다. `main` 브랜치 루트가 GitHub Pages로 배포됩니다.
 
-## 배포
-1. ZIP을 풀어서 **내용물**(`index.html`, `conferences.json`, `scripts/`, `.github/`)을 `unggix/conference-info` 저장소 루트에 업로드/교체.
-2. Settings → Pages → Deploy from a branch, `main` / `(root)`.
-3. Settings → Actions → General 에서 workflow 실행이 허용되는지 확인.
-4. Actions → Check conference CFPs monthly → Run workflow 로 수동 테스트.
-5. Issues 탭에 생성된 월간 점검 결과를 보고, 변경 확인 후 `conferences.json`을 수정하면 Pages에 반영됨.
+- `index.html`: 페이지. 색과 글꼴은 홈페이지(`unggix.github.io`)를 따릅니다.
+- `conferences.json`: 학회 데이터. 일정은 이 파일만 고치면 됩니다.
+- `scripts/check_cfps.py`: 매월 1일 공식 링크 접속을 점검해 Issue를 만듭니다. 날짜는 바꾸지 않습니다.
 
-**주의:** 이 버전은 월간 공식 페이지 접속·상태 점검 및 GitHub Issue 생성까지 자동화합니다. 공식 CFP는 문서 구조가 제각각이고 날짜 오류가 위험하기 때문에 Deadline/장소를 자동으로 덮어쓰지 않습니다. 2027/2028 회차는 검토 후 갱신합니다.
+## 데이터 규칙
 
-GitHub Actions `cron`은 UTC 기준이며 예약 실행이 지연될 수 있습니다.
+- 날짜는 공식 사이트에서 확인한 것만 적습니다. 발표 전이면 `deadline`은 `null`로 둡니다.
+- `deadline`은 D-day 계산용 KST 시각입니다. AoE 마감은 다음 날 20:59 KST입니다. 공식 사이트에 시간대가 없으면 당일 23:59 KST로 적고 `deadlineText`에 "시간대 미표기"라고 씁니다.
+- 라운드가 여러 번이면 첫 라운드를 `deadline`에, 나머지를 `rounds`에 적습니다. 페이지는 아직 열려 있는 첫 라운드를 보여 줍니다.
+- 다음 회차가 발표되면 `year`부터 `cfp`까지 새 회차로 바꿉니다.
+- `checked`는 공식 사이트를 마지막으로 확인한 날짜입니다.
