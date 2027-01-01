@@ -15,7 +15,7 @@
     "core": "",
     "url": "https://mlsys.org/Conferences/2027",
     "cfp": "https://mlsys.org/Conferences/2027/CallForPapers",
-    "checked": "2026-12-27"
+    "checked": "2027-01-01"
   },
   {
     "id": "RTAS",
@@ -34,7 +34,7 @@
     "url": "https://2027.rtas.org/",
     "cfp": "https://2027.rtas.org/cfp/",
     "paper": "2026 ZeroSwap (Best Paper) · 2025 CROS-RT (Best Paper)",
-    "checked": "2026-12-27"
+    "checked": "2027-01-01"
   },
   {
     "id": "ECRTS",
@@ -72,7 +72,7 @@
     "url": "https://2027.rtss.org/",
     "cfp": "https://2027.rtss.org/author-info/",
     "paper": "2026 LaWL · 2022 RT-MOT · 2021 LaLaRAND",
-    "checked": "2026-12-27"
+    "checked": "2027-01-01"
   },
   {
     "id": "RTNS",
@@ -100,7 +100,7 @@
         "deadlineText": "2027.08.12 (AoE, 3차 잠정)"
       }
     ],
-    "checked": "2026-12-27"
+    "checked": "2027-01-01"
   },
   {
     "id": "RTCSA",
@@ -119,7 +119,7 @@
     "url": "https://rtcsa2026.github.io/",
     "cfp": "https://rtcsa2026.github.io/?page=cfp.html",
     "paper": "2024 Cooperative Network-Computation Load Balancing Simulator (공동저자 실적)",
-    "checked": "2026-12-27"
+    "checked": "2027-01-01"
   },
   {
     "id": "EMSOFT",
@@ -138,7 +138,7 @@
     "url": "https://esweek.org/",
     "cfp": "https://esweek.org/emsoft_cfp/",
     "paper": "2019 Thermal-Aware Scheduling · 2018 Thermal-Aware Resource Management",
-    "checked": "2026-12-27"
+    "checked": "2027-01-01"
   },
   {
     "id": "ICCPS",
@@ -156,7 +156,7 @@
     "core": "",
     "url": "https://iccps.acm.org/",
     "cfp": "https://hscc-iccps2027.taylortjohnson.com/call-for-papers/",
-    "checked": "2026-12-27"
+    "checked": "2027-01-01"
   },
   {
     "id": "DAC",
@@ -175,7 +175,7 @@
     "url": "https://dac.com/2027",
     "cfp": "https://dac.com/2027/program/research-manuscript-submissions",
     "paper": "2026 SCOUT · 2024 RT-MDM · 2023 SPET",
-    "checked": "2026-12-27"
+    "checked": "2027-01-01"
   },
   {
     "id": "ICCAD",
@@ -194,7 +194,7 @@
     "url": "https://iccad.com/",
     "cfp": "https://iccad.com/2026/call-for-papers",
     "paper": "2026 CoRT · 2025 Mitigating Resource Contention",
-    "checked": "2026-12-27"
+    "checked": "2027-01-01"
   },
   {
     "id": "IROS",
@@ -213,7 +213,7 @@
     "url": "https://2027.ieee-iros.org/",
     "cfp": "https://www.ieee-ras.org/events/category/important-dates/deadlines/",
     "paper": "2025 Masked Autoencoders are Robust Task Offloaders",
-    "checked": "2026-12-27"
+    "checked": "2027-01-01"
   },
   {
     "id": "MobiSys",
@@ -232,7 +232,7 @@
     "url": "https://www.sigmobile.org/mobisys/2027/",
     "cfp": "https://www.sigmobile.org/mobisys/2027/call_for_papers/",
     "paper": "",
-    "checked": "2026-12-27"
+    "checked": "2027-01-01"
   },
   {
     "id": "MobiCom",
@@ -251,7 +251,7 @@
     "url": "https://sigmobile.org/mobicom/2027/",
     "cfp": "https://sigmobile.org/mobicom/2027/cfp.html",
     "paper": "",
-    "checked": "2026-12-27"
+    "checked": "2027-01-01"
   },
   {
     "id": "SenSys",
@@ -270,6 +270,6 @@
     "url": "https://sensys.acm.org/2027/",
     "cfp": "https://sensys.acm.org/2027/cfp.html",
     "paper": "",
-    "checked": "2026-12-27"
+    "checked": "2027-01-01"
   }
 ]
